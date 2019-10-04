@@ -3,3 +3,5 @@ Welcome to the wNim wiki!
 # Getting Started
 
 [First App: Hello World](https://github.com/khchen/wNim/wiki/First-App:-Hello-World)
+
+[Change Window Size and Position](https://github.com/khchen/wNim/wiki/Change-Window-Size-and-Position)
