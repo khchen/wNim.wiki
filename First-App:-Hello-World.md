@@ -18,4 +18,4 @@ app.mainLoop()
 ```
 
 # Screenshot
-![image2](https://user-images.githubusercontent.com/5612339/66239720-36c5fb80-e72d-11e9-94cc-93a55fc3ba9b.png)
+![image](https://user-images.githubusercontent.com/5612339/66239720-36c5fb80-e72d-11e9-94cc-93a55fc3ba9b.png)
