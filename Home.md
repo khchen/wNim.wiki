@@ -7,3 +7,5 @@ Welcome to the wNim wiki!
 [Change Window Size and Position](https://github.com/khchen/wNim/wiki/Change-Window-Size-and-Position)
 
 [Event Handling](https://github.com/khchen/wNim/wiki/Event-Handling)
+
+[GUI Layout](https://github.com/khchen/wNim/wiki/GUI-Layout)
