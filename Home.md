@@ -9,3 +9,5 @@ Welcome to the wNim wiki!
 [Event Handling](https://github.com/khchen/wNim/wiki/Event-Handling)
 
 [GUI Layout](https://github.com/khchen/wNim/wiki/GUI-Layout)
+
+[Menus](https://github.com/khchen/wNim/wiki/Menus)
