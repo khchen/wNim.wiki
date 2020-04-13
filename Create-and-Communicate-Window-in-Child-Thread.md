@@ -117,7 +117,7 @@ frame.show()
 app.mainLoop()
 ```
 
-An Win32's event object can be used as a signal to communicate with child thread without a window.
+A Win32's event object can be used as a signal to communicate with child thread without a window.
 ```nim
 import threadpool, os, winim/lean
 import wNim/[wApp, wFrame, wButton]
