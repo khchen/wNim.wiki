@@ -14,7 +14,7 @@ label.center() # Center label window in parent's client area
 frame.center() # Center frame window in screen
 frame.show() # A frame is hidden on creation by default.
 
-app.mainLoop()
+app.mainLoop() # or app.run()
 ```
 Let's explain some basic principle for wNim apps:
 1. All wNim apps need a wApp object, call App() to generate one. For multi-thread apps, call App() for every thread.
